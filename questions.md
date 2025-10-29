@@ -1,0 +1,1 @@
+1. We use **Branches** so we can make changes that we can work on features without effecting main.
